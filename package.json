@@ -1,0 +1,21 @@
+{
+  "name": "kaygold-exam-suite-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kaygold Exam Suite Mobile by Kaygold Techies — offline Android exam designer and exam manager for teachers and students.",
+  "scripts": {
+    "test": "node tests/core.test.js",
+    "serve": "npx --yes serve www -l 8767",
+    "android:add": "npx cap add android",
+    "cap:sync": "npx cap sync",
+    "assets": "npx capacitor-assets generate --android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.0"
+  }
+}
